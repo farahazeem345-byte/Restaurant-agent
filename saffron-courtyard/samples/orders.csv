@@ -1,0 +1,2 @@
+order_id,name,email,address,items,quantity,total,status,created_at
+ORD-SAMPLE01,Sam Rivera,sam@example.com,"House 12, Street 3, DHA",2x M3 Chicken biryani (single),2,1250,confirmed,2026-01-15T18:30:00

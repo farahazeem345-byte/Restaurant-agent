@@ -1,0 +1,24 @@
+code,name,category,price,allergens,vegetarian
+S1,Chicken corn soup,Starters,450,Egg,no
+S2,Vegetable spring rolls (6),Starters,550,"Gluten, soy",yes
+S3,Dahi baray,Starters,400,Dairy,yes
+S4,Fish fingers (8),Starters,950,"Fish, gluten, egg",no
+M1,Chicken karahi (half),Mains,1400,Dairy,no
+M2,Mutton karahi (half),Mains,2600,Dairy,no
+M3,Chicken biryani (single),Mains,550,Dairy,no
+M4,Daal makhani,Mains,700,Dairy,yes
+M5,Grilled chicken with vegetables,Mains,1250,Dairy,no
+M6,Beef burger with fries,Mains,900,"Gluten, dairy, egg",no
+M7,Vegetable Alfredo pasta,Mains,1100,"Gluten, dairy",yes
+B1,Chicken tikka (quarter),Barbecue and breads,500,Dairy,no
+B2,"Seekh kebab, beef (4)",Barbecue and breads,900,None listed,no
+B3,Malai boti (8 pieces),Barbecue and breads,950,Dairy,no
+R1,Tandoori roti,Barbecue and breads,40,Gluten,yes
+R2,Garlic naan,Barbecue and breads,180,"Gluten, dairy",yes
+D1,Gulab jamun (4),Desserts and drinks,350,"Dairy, gluten",yes
+D2,Kheer,Desserts and drinks,300,"Dairy, nuts",yes
+D3,Chocolate brownie,Desserts and drinks,500,"Gluten, dairy, egg",yes
+K1,Mint margarita,Desserts and drinks,350,None listed,yes
+K2,Sweet or salted lassi,Desserts and drinks,300,Dairy,yes
+K3,Soft drink (345 ml),Desserts and drinks,150,None listed,yes
+K4,Mineral water (500 ml),Desserts and drinks,80,None listed,yes

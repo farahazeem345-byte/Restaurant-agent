@@ -1,0 +1,140 @@
+{
+  "name": "Saffron Courtyard",
+  "about": "Fictional Pakistani and continental family restaurant.",
+  "address": "Block 4, Clifton, Karachi (fictional address)",
+  "services": [
+    "dine-in",
+    "table reservations",
+    "home delivery"
+  ],
+  "notes": [
+    "All meat is halal.",
+    "No alcohol is served.",
+    "All prices are in Pakistani rupees and include tax."
+  ],
+  "payment": "Cash or card at the restaurant; cash on delivery for home orders.",
+  "currency": "Rs",
+  "utc_offset_hours": 5,
+  "hours": {
+    "saturday": [
+      "12:00",
+      "23:00"
+    ],
+    "sunday": [
+      "12:00",
+      "23:00"
+    ],
+    "monday": [
+      "12:00",
+      "23:00"
+    ],
+    "tuesday": [
+      "12:00",
+      "23:00"
+    ],
+    "wednesday": [
+      "12:00",
+      "23:00"
+    ],
+    "thursday": [
+      "12:00",
+      "23:00"
+    ],
+    "friday": [
+      "14:00",
+      "23:00"
+    ]
+  },
+  "last_delivery_order": "22:15",
+  "last_reservation_start": "21:30",
+  "delivery_areas": {
+    "Clifton": {
+      "fee": 100,
+      "time": "30 to 40 minutes"
+    },
+    "DHA": {
+      "fee": 150,
+      "time": "35 to 50 minutes"
+    },
+    "Saddar": {
+      "fee": 200,
+      "time": "40 to 55 minutes"
+    },
+    "PECHS": {
+      "fee": 250,
+      "time": "45 to 60 minutes"
+    }
+  },
+  "minimum_order": 800,
+  "tables": [
+    {
+      "table_no": 1,
+      "seats": 2,
+      "location": "Indoor"
+    },
+    {
+      "table_no": 2,
+      "seats": 2,
+      "location": "Indoor"
+    },
+    {
+      "table_no": 3,
+      "seats": 2,
+      "location": "Indoor"
+    },
+    {
+      "table_no": 4,
+      "seats": 4,
+      "location": "Indoor"
+    },
+    {
+      "table_no": 5,
+      "seats": 4,
+      "location": "Indoor"
+    },
+    {
+      "table_no": 6,
+      "seats": 4,
+      "location": "Indoor"
+    },
+    {
+      "table_no": 7,
+      "seats": 4,
+      "location": "Indoor"
+    },
+    {
+      "table_no": 8,
+      "seats": 6,
+      "location": "Family hall"
+    },
+    {
+      "table_no": 9,
+      "seats": 6,
+      "location": "Family hall"
+    },
+    {
+      "table_no": 10,
+      "seats": 10,
+      "location": "Private room"
+    }
+  ],
+  "policies": [
+    "No delivery outside the listed areas.",
+    "Minimum order is Rs 800 before the delivery fee.",
+    "Maximum quantity is 20 of any one item; larger orders must be arranged with the manager.",
+    "Each booking holds one table for 90 minutes. Bookings on the same table do not overlap.",
+    "Reservations can be made up to 30 days ahead. The first start time is opening time.",
+    "The smallest free table that fits is assigned. Tables are not joined; parties above 10 must contact the manager.",
+    "Tables are held for 15 minutes after the start time. Cancel reservations at least 2 hours ahead. No booking fee.",
+    "An order is placed only after the customer confirms the items, total and address.",
+    "Orders can be cancelled within 5 minutes of confirmation (not through this chat; contact the manager).",
+    "Complaints need a valid Order ID and should be made within 24 hours. A manager reviews them within 2 working days.",
+    "The assistant cannot promise or approve refunds, discounts or free items."
+  ],
+  "common_questions": {
+    "vegetarian": "S2, S3, M4 and M7, plus breads, desserts D1 to D3 and drinks. D3 contains egg.",
+    "allergies": "The kitchen handles nuts, gluten, dairy, egg, fish and soy, so no dish can be guaranteed allergen-free.",
+    "parking": "Free parking for dine-in guests.",
+    "anything else": "Say you do not know and suggest asking the manager."
+  }
+}
